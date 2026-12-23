@@ -1,8 +1,9 @@
-"""108 messages in a different style from Bitext, four per intent, written by the builder (Claude).
+"""162 messages in a different style from Bitext, six per intent, written by the builder (Claude).
 
 DEV (two per intent) was written before any model was scored and is used to set the
 confidence threshold. TEST (two per intent) was written after seeing the DEV scores but before
-the threshold, prompt or checks existed, and is only used for the final score."""
+the threshold, prompt or checks existed. It scored run 1. FINAL (two per intent) was written
+after run 1, before the redesigned version was run on it, and is only used for the final score."""
 from replydrafter.data import ROOT, write_jsonl
 
 DEV = {
@@ -63,6 +64,35 @@ TEST = {
     "track_order": ["Can you tell me where order 90122 has got to?", "It's been four days, has my package left yet?"],
     "track_refund": ["When will the refund you promised land in my bank?", "Still waiting on my 60 dollars back, what's happening with it?"],
 }
+FINAL = {
+    "cancel_order": ["I ordered the wrong size tent, scrap order 40172 please", "Is it too late to pull out of an order I placed last night?"],
+    "change_order": ["Take the mug out of my order but keep the plates", "I want two chairs rather than one on order 66318"],
+    "change_shipping_address": ["My order is headed to my old office, can I redirect it?", "I put the wrong street on my order"],
+    "check_cancellation_fee": ["Will I lose any money if I cancel?", "How much is the exit charge on my plan?"],
+    "check_invoice": ["Where would I find the bill for my September order?", "I want to see what you invoiced me for"],
+    "check_payment_methods": ["Can I use a debit card?", "Do you accept bank transfer?"],
+    "check_refund_policy": ["When am I allowed a refund and when am I not?", "If I open the box, can I still get my money back?"],
+    "complaint": ["Your service has been awful and nobody seems to care", "I'm fed up. This needs to go to whoever is in charge"],
+    "contact_customer_service": ["What's the phone number for help?", "When can I reach your support desk?"],
+    "contact_human_agent": ["Give me a human please", "I'd rather speak to a member of staff"],
+    "create_account": ["How do I join your site?", "I want to set up a login, where do I start?"],
+    "delete_account": ["Close my account and wipe my data", "I don't need my account any more, please get rid of it"],
+    "delivery_options": ["Is there an express service?", "How can you send it to me, courier or post?"],
+    "delivery_period": ["What's the usual wait for a delivery?", "I need it within the week, is that realistic?"],
+    "edit_account": ["How can I change the phone number you have for me?", "I need to fix my date of birth in my account settings"],
+    "get_invoice": ["Could I have an invoice for order 73355 for my tax return?", "I threw away the bill, can I get another copy?"],
+    "get_refund": ["The bag ripped on day two, I'd like a refund", "How do I go about claiming my money back?"],
+    "newsletter_subscription": ["Where do I sign up for your email updates?", "Stop emailing me your newsletter"],
+    "payment_issue": ["My payment didn't go through but my bank shows it", "Paying with my card gives me an error"],
+    "place_order": ["How do I buy something from you?", "I want to order a desk, what do I do?"],
+    "recover_password": ["I can't log in because I forgot my password", "Need a new password, the old one is gone from my head"],
+    "registration_problems": ["Signing up fails at the last step", "Your registration page won't take my email"],
+    "review": ["Can I post my thoughts on the rucksack somewhere?", "I'd like to write a review of my new kettle"],
+    "set_up_shipping_address": ["How do I add a delivery address?", "Can I store two addresses, home and work?"],
+    "switch_account": ["Can I change from standard to gold?", "How do I upgrade my account?"],
+    "track_order": ["Has order 81460 shipped yet?", "How can I see where my delivery is?"],
+    "track_refund": ["What's the status of my refund?", "I sent the shoes back ages ago, where is my money?"],
+}
 if __name__ == "__main__":
-    for name, group in (("dev", DEV), ("test", TEST)):
+    for name, group in (("dev", DEV), ("test", TEST), ("final", FINAL)):
         write_jsonl(ROOT / "eval" / f"own_words_{name}.jsonl", [{"text": t, "intent": i} for i, ts in group.items() for t in ts])

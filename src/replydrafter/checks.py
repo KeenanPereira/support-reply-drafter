@@ -10,6 +10,7 @@ COURTESY = set(words(
     "hi hello dear thank thanks sorry apologise apologize understand happy glad assist assistance help let know "
     "question questions further please feel free contact reach out best regards team customer support reply here "
     "would like want need may should just also any more information hear inconvenience caused appreciate us "
+    "touch request guide process who they their "
     "looking following steps sure certainly yes no not them they it's there that you're you'll you've we're we'll"
 ))
 DONE = re.compile(
@@ -19,6 +20,15 @@ DONE = re.compile(
     re.I,
 )
 MIN_BACKED = 0.6
+DAYS = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"}
+
+
+def unsourced_names(reply: str, article: dict) -> list[str]:
+    """Capitalised words inside a sentence that the article never uses. This stops "Yes, Apple Pay
+    is accepted" when the only place Apple Pay appears is the customer's question."""
+    source = f"{article['title']} {article['body']}".lower()
+    names = re.findall(r"(?<=[a-z0-9,;:'\"] )'?([A-Z][A-Za-z]+)", reply)
+    return sorted({n for n in names if n not in DAYS and n.lower() not in source and n != "I"})
 
 
 def backed_share(reply: str, article: dict, message: str) -> float:
@@ -38,6 +48,9 @@ def problems(reply: str, article: dict, message: str) -> list[str]:
     extra = set(re.findall(r"\d+", reply)) - set(re.findall(r"\d+", source))
     if extra:
         out.append("number not in the article: " + ", ".join(sorted(extra)))
+    names = unsourced_names(reply, article)
+    if names:
+        out.append("name not in the article: " + ", ".join(names))
     if DONE.search(reply) and not DONE.search(article["body"]):
         out.append("says something was already done")
     if re.search(r"https?://|www\.|\S+@\S+|\[[^\]]+\]", reply):

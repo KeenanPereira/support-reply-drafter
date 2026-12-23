@@ -40,11 +40,17 @@ class Bm25:
         return s
 
 
+GENERAL_FIRST = 0.01  # set on dev messages, see docs/decisions.md
+
+
 class ArticleSearch:
     def __init__(self, kb: list[dict], embedder):
         self.kb = kb
         self.embedder = embedder
         self.bm25 = Bm25([f"{a['title']} {a['title']} {a['body']}" for a in kb])
+        # Long titles are mostly special cases ("Can I return a product if it was bought with a
+        # gift card?"). Each word in the title costs a little, so the general article wins a near-tie.
+        self.title_words = np.array([len(words(a["title"])) for a in kb])
         self.vec = embedder.embed([f"{a['title']} {a['body']}" for a in kb])
 
     def search_many(self, asks: list[tuple[str, str]], k: int = 3, mode: str = "meaning") -> list[list[dict]]:
@@ -56,7 +62,7 @@ class ArticleSearch:
         if mode in ("keyword", "hybrid"):
             each.append(np.array([self.bm25.scores(q) for q in qs]))
         if mode in ("meaning", "hybrid"):
-            each.append(self.embedder.embed(qs) @ self.vec.T)
+            each.append(self.embedder.embed(qs) @ self.vec.T - GENERAL_FIRST * self.title_words)
         for scores in each:
             rank = np.argsort(np.argsort(-scores, axis=1, kind="stable"), axis=1)
             fused += 1 / (10 + rank)

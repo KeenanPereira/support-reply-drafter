@@ -1,0 +1,54 @@
+{"text": "I ordered the wrong size tent, scrap order 40172 please", "intent": "cancel_order"}
+{"text": "Is it too late to pull out of an order I placed last night?", "intent": "cancel_order"}
+{"text": "Take the mug out of my order but keep the plates", "intent": "change_order"}
+{"text": "I want two chairs rather than one on order 66318", "intent": "change_order"}
+{"text": "My order is headed to my old office, can I redirect it?", "intent": "change_shipping_address"}
+{"text": "I put the wrong street on my order", "intent": "change_shipping_address"}
+{"text": "Will I lose any money if I cancel?", "intent": "check_cancellation_fee"}
+{"text": "How much is the exit charge on my plan?", "intent": "check_cancellation_fee"}
+{"text": "Where would I find the bill for my September order?", "intent": "check_invoice"}
+{"text": "I want to see what you invoiced me for", "intent": "check_invoice"}
+{"text": "Can I use a debit card?", "intent": "check_payment_methods"}
+{"text": "Do you accept bank transfer?", "intent": "check_payment_methods"}
+{"text": "When am I allowed a refund and when am I not?", "intent": "check_refund_policy"}
+{"text": "If I open the box, can I still get my money back?", "intent": "check_refund_policy"}
+{"text": "Your service has been awful and nobody seems to care", "intent": "complaint"}
+{"text": "I'm fed up. This needs to go to whoever is in charge", "intent": "complaint"}
+{"text": "What's the phone number for help?", "intent": "contact_customer_service"}
+{"text": "When can I reach your support desk?", "intent": "contact_customer_service"}
+{"text": "Give me a human please", "intent": "contact_human_agent"}
+{"text": "I'd rather speak to a member of staff", "intent": "contact_human_agent"}
+{"text": "How do I join your site?", "intent": "create_account"}
+{"text": "I want to set up a login, where do I start?", "intent": "create_account"}
+{"text": "Close my account and wipe my data", "intent": "delete_account"}
+{"text": "I don't need my account any more, please get rid of it", "intent": "delete_account"}
+{"text": "Is there an express service?", "intent": "delivery_options"}
+{"text": "How can you send it to me, courier or post?", "intent": "delivery_options"}
+{"text": "What's the usual wait for a delivery?", "intent": "delivery_period"}
+{"text": "I need it within the week, is that realistic?", "intent": "delivery_period"}
+{"text": "How can I change the phone number you have for me?", "intent": "edit_account"}
+{"text": "I need to fix my date of birth in my account settings", "intent": "edit_account"}
+{"text": "Could I have an invoice for order 73355 for my tax return?", "intent": "get_invoice"}
+{"text": "I threw away the bill, can I get another copy?", "intent": "get_invoice"}
+{"text": "The bag ripped on day two, I'd like a refund", "intent": "get_refund"}
+{"text": "How do I go about claiming my money back?", "intent": "get_refund"}
+{"text": "Where do I sign up for your email updates?", "intent": "newsletter_subscription"}
+{"text": "Stop emailing me your newsletter", "intent": "newsletter_subscription"}
+{"text": "My payment didn't go through but my bank shows it", "intent": "payment_issue"}
+{"text": "Paying with my card gives me an error", "intent": "payment_issue"}
+{"text": "How do I buy something from you?", "intent": "place_order"}
+{"text": "I want to order a desk, what do I do?", "intent": "place_order"}
+{"text": "I can't log in because I forgot my password", "intent": "recover_password"}
+{"text": "Need a new password, the old one is gone from my head", "intent": "recover_password"}
+{"text": "Signing up fails at the last step", "intent": "registration_problems"}
+{"text": "Your registration page won't take my email", "intent": "registration_problems"}
+{"text": "Can I post my thoughts on the rucksack somewhere?", "intent": "review"}
+{"text": "I'd like to write a review of my new kettle", "intent": "review"}
+{"text": "How do I add a delivery address?", "intent": "set_up_shipping_address"}
+{"text": "Can I store two addresses, home and work?", "intent": "set_up_shipping_address"}
+{"text": "Can I change from standard to gold?", "intent": "switch_account"}
+{"text": "How do I upgrade my account?", "intent": "switch_account"}
+{"text": "Has order 81460 shipped yet?", "intent": "track_order"}
+{"text": "How can I see where my delivery is?", "intent": "track_order"}
+{"text": "What's the status of my refund?", "intent": "track_refund"}
+{"text": "I sent the shoes back ages ago, where is my money?", "intent": "track_refund"}

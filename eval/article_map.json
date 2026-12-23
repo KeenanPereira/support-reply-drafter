@@ -7,7 +7,6 @@
     "check_invoice": ["HC-38"],
     "check_payment_methods": ["HC-02"],
     "check_refund_policy": ["HC-04", "HC-26"],
-    "contact_customer_service": ["HC-27"],
     "create_account": ["HC-01"],
     "delivery_options": ["HC-06", "HC-23"],
     "delivery_period": ["HC-06"],

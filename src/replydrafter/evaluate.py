@@ -28,7 +28,7 @@ def right_articles(text: str, intent: str) -> list[str]:
 
 def score_models() -> dict:
     train, dev, test = (read_jsonl(CACHE / f"{n}.jsonl") for n in ("train", "dev", "test"))
-    own_dev, own_test = (read_jsonl(ROOT / "eval" / f"own_words_{n}.jsonl") for n in ("dev", "test"))
+    own_dev, own_test = (read_jsonl(ROOT / "eval" / f"own_words_{n}.jsonl") for n in ("dev", "final"))
     emb = FastEmbedder()
     clf, base = IntentClassifier(emb).fit(train), TfidfClassifier().fit(train)
     own_dev_pred = clf.predict([r["text"] for r in own_dev])
@@ -38,7 +38,7 @@ def score_models() -> dict:
         "threshold_set_on": "54 own-words dev messages: the lowest cut-off where 90% of those kept are right",
     }
     preds = {}
-    for name, rows in (("bitext_test", test), ("own_words_test", own_test)):
+    for name, rows in (("bitext_test", test), ("own_words_final", own_test)):
         start = time.perf_counter()
         p = preds[name] = clf.predict([r["text"] for r in rows])
         ms = (time.perf_counter() - start) * 1000 / len(rows)
@@ -54,7 +54,7 @@ def score_models() -> dict:
             "mistakes": [[r["text"], r["intent"], x, round(c, 2)] for (x, c), r in zip(p, rows) if x != r["intent"]],
         }
     search = ArticleSearch(read_jsonl(KB), emb)
-    for name, rows in (("bitext_test", test), ("own_words_test", own_test)):
+    for name, rows in (("bitext_test", test), ("own_words_final", own_test)):
         ask = [(r, p[0]) for r, p in zip(rows, preds[name]) if r["intent"] not in HANDOFF]
         res = out[name]["article_search"] = {"messages_an_article_answers": len(ask)}
         for label, mode, use in (("keyword_alone", "keyword", 0), ("meaning_alone", "meaning", 0),
@@ -70,14 +70,15 @@ def score_models() -> dict:
     return out
 
 
-def build_inbox(per_intent: int = 4) -> list[dict]:
-    """The test inbox: 4 Bitext test messages and 2 own-words test messages for each intent."""
+def build_inbox(per_intent: int = 4, skip: int = 4) -> list[dict]:
+    """The test inbox: 4 Bitext test messages and 2 own-words messages for each intent. The first
+    `skip` of each intent were used in run 1 and shaped the design, so they are not used again."""
     rows, count = [], {}
     for r in read_jsonl(CACHE / "test.jsonl"):
         count[r["intent"]] = count.get(r["intent"], 0) + 1
-        if count[r["intent"]] <= per_intent:
+        if skip < count[r["intent"]] <= skip + per_intent:
             rows.append({"set": "bitext", **r})
-    rows += [{"set": "own_words", **r} for r in read_jsonl(ROOT / "eval" / "own_words_test.jsonl")]
+    rows += [{"set": "own_words", **r} for r in read_jsonl(ROOT / "eval" / "own_words_final.jsonl")]
     return [{"n": i + 1, **r, "right_articles": right_articles(r["text"], r["intent"])} for i, r in enumerate(rows)]
 
 

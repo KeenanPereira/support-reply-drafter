@@ -3,6 +3,7 @@
   "intents": {
     "check_cancellation_fee": "No help article covers cancellation fees",
     "complaint": "A complaint needs a person",
+    "contact_customer_service": "The help centre articles on phone, email and hours have blanks in them",
     "contact_human_agent": "The customer asked for a person",
     "delete_account": "No help article covers closing an account",
     "payment_issue": "A payment problem needs the customer's records",

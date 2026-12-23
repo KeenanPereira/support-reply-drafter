@@ -23,6 +23,13 @@ def test_a_bad_reply_is_caught(reply, why):
     assert any(why in p for p in problems(reply, RETURNS, "can I send this back"))
 
 
+def test_a_name_only_the_customer_used_is_not_confirmed():
+    pay = {"id": "HC-02", "title": "What payment methods do you accept?", "body": "We accept major credit cards, debit cards, and PayPal as payment methods for online orders."}
+    bad = "Yes, Apple Pay is accepted as a payment method for online orders."
+    assert any("Apple" in p for p in problems(bad, pay, "Is Apple Pay OK?"))
+    assert problems("Yes, we accept PayPal as a payment method for online orders.", pay, "paypal?") == []
+
+
 def test_a_number_from_the_customer_is_allowed():
     order = {"id": "HC-05", "title": "Can I cancel my order?", "body": "You can cancel your order if it has not been shipped yet."}
     assert problems("You can cancel order 51220 if it has not been shipped yet.", order, "cancel order #51220") == []

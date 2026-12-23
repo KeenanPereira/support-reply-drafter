@@ -8,7 +8,7 @@
   "embedding_right": 1074,
   "kept_above_threshold": 1062,
   "kept_right": 1059,
-  "ms_per_message": 6.2,
+  "ms_per_message": 9.4,
   "mistakes": [
    [
     "I canno longer afford purchase #79675",
@@ -48,137 +48,131 @@
    ]
   ],
   "article_search": {
-   "messages_an_article_answers": 720,
+   "messages_an_article_answers": 680,
    "keyword_alone": {
-    "first": 272,
-    "in_top_3": 350
+    "first": 267,
+    "in_top_3": 343
    },
    "meaning_alone": {
-    "first": 448,
-    "in_top_3": 545
+    "first": 472,
+    "in_top_3": 580
    },
    "keyword_plus_intent": {
     "first": 540,
-    "in_top_3": 588
+    "in_top_3": 584
    },
    "meaning_plus_intent": {
-    "first": 594,
-    "in_top_3": 651
+    "first": 618,
+    "in_top_3": 662
    },
    "both_plus_intent": {
-    "first": 585,
-    "in_top_3": 627
+    "first": 594,
+    "in_top_3": 644
    }
   }
  },
- "own_words_test": {
+ "own_words_final": {
   "messages": 54,
-  "tfidf_right": 19,
-  "embedding_right": 41,
-  "kept_above_threshold": 26,
-  "kept_right": 25,
-  "ms_per_message": 7.6,
+  "tfidf_right": 23,
+  "embedding_right": 42,
+  "kept_above_threshold": 34,
+  "kept_right": 33,
+  "ms_per_message": 6.6,
   "mistakes": [
    [
-    "I'll be at my sister's next week, can the box go there instead?",
-    "change_shipping_address",
-    "set_up_shipping_address",
-    0.46
-   ],
-   [
-    "Does it cost anything to call off an order?",
-    "check_cancellation_fee",
+    "I ordered the wrong size tent, scrap order 40172 please",
     "cancel_order",
-    0.61
+    "change_order",
+    0.4
    ],
    [
-    "What would I owe you if I ended my membership this month?",
+    "Take the mug out of my order but keep the plates",
+    "change_order",
+    "cancel_order",
+    0.24
+   ],
+   [
+    "My order is headed to my old office, can I redirect it?",
+    "change_shipping_address",
+    "change_order",
+    0.33
+   ],
+   [
+    "Will I lose any money if I cancel?",
     "check_cancellation_fee",
     "delete_account",
-    0.37
+    0.44
    ],
    [
-    "Say I don't like it once it arrives, do I get my money back?",
+    "Do you accept bank transfer?",
+    "check_payment_methods",
+    "switch_account",
+    0.23
+   ],
+   [
+    "If I open the box, can I still get my money back?",
     "check_refund_policy",
-    "cancel_order",
-    0.42
+    "get_refund",
+    0.76
    ],
    [
-    "Terrible experience from start to finish, I expect someone to answer for this",
+    "Your service has been awful and nobody seems to care",
+    "complaint",
+    "review",
+    0.33
+   ],
+   [
+    "I'm fed up. This needs to go to whoever is in charge",
     "complaint",
     "contact_human_agent",
     0.34
    ],
    [
-    "Are you lot open on Sundays?",
-    "contact_customer_service",
-    "place_order",
-    0.4
-   ],
-   [
-    "I'd like to register, what do I click?",
-    "create_account",
-    "registration_problems",
-    0.6
-   ],
-   [
-    "Can I pay extra to get it faster?",
-    "delivery_options",
+    "The bag ripped on day two, I'd like a refund",
     "get_refund",
-    0.35
+    "check_refund_policy",
+    0.37
    ],
    [
-    "I need a receipt with VAT on it for order 44871",
-    "get_invoice",
-    "track_order",
-    0.17
+    "How do I upgrade my account?",
+    "switch_account",
+    "edit_account",
+    0.49
    ],
    [
-    "Put me on the list for your news and deals",
-    "newsletter_subscription",
-    "place_order",
-    0.63
-   ],
-   [
-    "Can you walk me through ordering from your site?",
-    "place_order",
-    "delivery_options",
-    0.27
-   ],
-   [
-    "It's been four days, has my package left yet?",
+    "How can I see where my delivery is?",
     "track_order",
     "delivery_period",
-    0.93
+    0.48
    ],
    [
-    "When will the refund you promised land in my bank?",
+    "I sent the shoes back ages ago, where is my money?",
     "track_refund",
     "get_refund",
-    0.39
+    0.6
    ]
   ],
   "article_search": {
-   "messages_an_article_answers": 36,
+   "messages_an_article_answers": 34,
    "keyword_alone": {
-    "first": 7,
-    "in_top_3": 14
+    "first": 9,
+    "in_top_3": 12
    },
    "meaning_alone": {
-    "first": 20,
+    "first": 23,
     "in_top_3": 27
    },
    "keyword_plus_intent": {
-    "first": 19,
-    "in_top_3": 27
+    "first": 24,
+    "in_top_3": 28
    },
    "meaning_plus_intent": {
-    "first": 26,
-    "in_top_3": 28
+    "first": 29,
+    "in_top_3": 32
    },
    "both_plus_intent": {
-    "first": 23,
-    "in_top_3": 28
+    "first": 27,
+    "in_top_3": 33
    }
   }
  }
