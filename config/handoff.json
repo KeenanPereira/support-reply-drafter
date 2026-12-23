@@ -1,0 +1,14 @@
+{
+  "about": "Intents a person always answers, with the reason shown in the queue. The team lead owns this file.",
+  "intents": {
+    "check_cancellation_fee": "No help article covers cancellation fees",
+    "complaint": "A complaint needs a person",
+    "contact_human_agent": "The customer asked for a person",
+    "delete_account": "No help article covers closing an account",
+    "payment_issue": "A payment problem needs the customer's records",
+    "registration_problems": "A sign-up fault needs investigating",
+    "set_up_shipping_address": "No help article covers adding a new address",
+    "switch_account": "No help article covers changing account type",
+    "track_refund": "Refund status needs the customer's records"
+  }
+}

@@ -1,0 +1,54 @@
+{"text": "Changed my mind about the rug, order 70415, please don't send it", "intent": "cancel_order"}
+{"text": "My son ordered a console without asking me. How do I undo it?", "intent": "cancel_order"}
+{"text": "Can I add a phone case to the order I made this morning?", "intent": "change_order"}
+{"text": "Order 29930 should be size 9, not size 8. Can you sort that?", "intent": "change_order"}
+{"text": "I'll be at my sister's next week, can the box go there instead?", "intent": "change_shipping_address"}
+{"text": "Wrong postcode on my order, how do I correct where it's going?", "intent": "change_shipping_address"}
+{"text": "Does it cost anything to call off an order?", "intent": "check_cancellation_fee"}
+{"text": "What would I owe you if I ended my membership this month?", "intent": "check_cancellation_fee"}
+{"text": "I can't work out where my bills are kept on your site", "intent": "check_invoice"}
+{"text": "Show me what I was billed for in October please", "intent": "check_invoice"}
+{"text": "Is Apple Pay OK?", "intent": "check_payment_methods"}
+{"text": "Which cards work on your site?", "intent": "check_payment_methods"}
+{"text": "Say I don't like it once it arrives, do I get my money back?", "intent": "check_refund_policy"}
+{"text": "What are your rules on refunds?", "intent": "check_refund_policy"}
+{"text": "Terrible experience from start to finish, I expect someone to answer for this", "intent": "complaint"}
+{"text": "I want to report how badly your team handled my case", "intent": "complaint"}
+{"text": "How do I get hold of your support team?", "intent": "contact_customer_service"}
+{"text": "Are you lot open on Sundays?", "intent": "contact_customer_service"}
+{"text": "Is there an actual person I can chat to?", "intent": "contact_human_agent"}
+{"text": "I don't want the robot, put me through to someone", "intent": "contact_human_agent"}
+{"text": "I'd like to register, what do I click?", "intent": "create_account"}
+{"text": "Do you have a page where I can open an account?", "intent": "create_account"}
+{"text": "Remove all my details and shut my account", "intent": "delete_account"}
+{"text": "I want out. How do I get rid of my profile?", "intent": "delete_account"}
+{"text": "Can I pay extra to get it faster?", "intent": "delivery_options"}
+{"text": "What shipping choices do I have?", "intent": "delivery_options"}
+{"text": "How long until my stuff arrives once I've paid?", "intent": "delivery_period"}
+{"text": "When would a parcel sent on Monday get to me?", "intent": "delivery_period"}
+{"text": "The email on my account is an old one, how do I change it?", "intent": "edit_account"}
+{"text": "My name is spelled wrong on my profile", "intent": "edit_account"}
+{"text": "I need a receipt with VAT on it for order 44871", "intent": "get_invoice"}
+{"text": "Can I download the bill for what I bought last week?", "intent": "get_invoice"}
+{"text": "Please refund me for the blender, it isn't what I expected", "intent": "get_refund"}
+{"text": "These shoes are going back, how do I get paid back?", "intent": "get_refund"}
+{"text": "Put me on the list for your news and deals", "intent": "newsletter_subscription"}
+{"text": "Too many marketing emails from you, how do I make them stop?", "intent": "newsletter_subscription"}
+{"text": "It took my money but says the payment failed", "intent": "payment_issue"}
+{"text": "Your checkout won't accept my card even though there's money on it", "intent": "payment_issue"}
+{"text": "I found a sofa I like, what's the next step to buy it?", "intent": "place_order"}
+{"text": "Can you walk me through ordering from your site?", "intent": "place_order"}
+{"text": "It says my password is wrong and I can't remember it", "intent": "recover_password"}
+{"text": "How do I get back into my account? I've forgotten the password", "intent": "recover_password"}
+{"text": "I can't register, the page just reloads every time", "intent": "registration_problems"}
+{"text": "It says my email is already taken when I try to sign up but I've never used you", "intent": "registration_problems"}
+{"text": "I want to tell other buyers how good this tent is", "intent": "review"}
+{"text": "Where do I put stars and a comment for the kettle?", "intent": "review"}
+{"text": "How do I add my work address to my account for deliveries?", "intent": "set_up_shipping_address"}
+{"text": "I haven't got an address saved yet, where do I enter one?", "intent": "set_up_shipping_address"}
+{"text": "Move me up to the gold tier please", "intent": "switch_account"}
+{"text": "I'm on pro but I only need the free one now", "intent": "switch_account"}
+{"text": "Can you tell me where order 90122 has got to?", "intent": "track_order"}
+{"text": "It's been four days, has my package left yet?", "intent": "track_order"}
+{"text": "When will the refund you promised land in my bank?", "intent": "track_refund"}
+{"text": "Still waiting on my 60 dollars back, what's happening with it?", "intent": "track_refund"}

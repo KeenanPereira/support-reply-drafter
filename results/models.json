@@ -1,0 +1,185 @@
+{
+ "train_messages": 8100,
+ "confidence_threshold": 0.65,
+ "threshold_set_on": "54 own-words dev messages: the lowest cut-off where 90% of those kept are right",
+ "bitext_test": {
+  "messages": 1080,
+  "tfidf_right": 1069,
+  "embedding_right": 1074,
+  "kept_above_threshold": 1062,
+  "kept_right": 1059,
+  "ms_per_message": 6.2,
+  "mistakes": [
+   [
+    "I canno longer afford purchase #79675",
+    "cancel_order",
+    "change_order",
+    0.36
+   ],
+   [
+    "assistance canging my shipping address",
+    "change_shipping_address",
+    "set_up_shipping_address",
+    0.66
+   ],
+   [
+    "I'm trying to find information about creating users",
+    "create_account",
+    "registration_problems",
+    0.65
+   ],
+   [
+    "I need a user",
+    "create_account",
+    "contact_human_agent",
+    0.66
+   ],
+   [
+    "question about freemium account canclelations",
+    "delete_account",
+    "switch_account",
+    0.45
+   ],
+   [
+    "lcate order #78865",
+    "track_order",
+    "change_order",
+    0.51
+   ]
+  ],
+  "article_search": {
+   "messages_an_article_answers": 720,
+   "keyword_alone": {
+    "first": 272,
+    "in_top_3": 350
+   },
+   "meaning_alone": {
+    "first": 448,
+    "in_top_3": 545
+   },
+   "keyword_plus_intent": {
+    "first": 540,
+    "in_top_3": 588
+   },
+   "meaning_plus_intent": {
+    "first": 594,
+    "in_top_3": 651
+   },
+   "both_plus_intent": {
+    "first": 585,
+    "in_top_3": 627
+   }
+  }
+ },
+ "own_words_test": {
+  "messages": 54,
+  "tfidf_right": 19,
+  "embedding_right": 41,
+  "kept_above_threshold": 26,
+  "kept_right": 25,
+  "ms_per_message": 7.6,
+  "mistakes": [
+   [
+    "I'll be at my sister's next week, can the box go there instead?",
+    "change_shipping_address",
+    "set_up_shipping_address",
+    0.46
+   ],
+   [
+    "Does it cost anything to call off an order?",
+    "check_cancellation_fee",
+    "cancel_order",
+    0.61
+   ],
+   [
+    "What would I owe you if I ended my membership this month?",
+    "check_cancellation_fee",
+    "delete_account",
+    0.37
+   ],
+   [
+    "Say I don't like it once it arrives, do I get my money back?",
+    "check_refund_policy",
+    "cancel_order",
+    0.42
+   ],
+   [
+    "Terrible experience from start to finish, I expect someone to answer for this",
+    "complaint",
+    "contact_human_agent",
+    0.34
+   ],
+   [
+    "Are you lot open on Sundays?",
+    "contact_customer_service",
+    "place_order",
+    0.4
+   ],
+   [
+    "I'd like to register, what do I click?",
+    "create_account",
+    "registration_problems",
+    0.6
+   ],
+   [
+    "Can I pay extra to get it faster?",
+    "delivery_options",
+    "get_refund",
+    0.35
+   ],
+   [
+    "I need a receipt with VAT on it for order 44871",
+    "get_invoice",
+    "track_order",
+    0.17
+   ],
+   [
+    "Put me on the list for your news and deals",
+    "newsletter_subscription",
+    "place_order",
+    0.63
+   ],
+   [
+    "Can you walk me through ordering from your site?",
+    "place_order",
+    "delivery_options",
+    0.27
+   ],
+   [
+    "It's been four days, has my package left yet?",
+    "track_order",
+    "delivery_period",
+    0.93
+   ],
+   [
+    "When will the refund you promised land in my bank?",
+    "track_refund",
+    "get_refund",
+    0.39
+   ]
+  ],
+  "article_search": {
+   "messages_an_article_answers": 36,
+   "keyword_alone": {
+    "first": 7,
+    "in_top_3": 14
+   },
+   "meaning_alone": {
+    "first": 20,
+    "in_top_3": 27
+   },
+   "keyword_plus_intent": {
+    "first": 19,
+    "in_top_3": 27
+   },
+   "meaning_plus_intent": {
+    "first": 26,
+    "in_top_3": 28
+   },
+   "both_plus_intent": {
+    "first": 23,
+    "in_top_3": 28
+   }
+  }
+ }
+}

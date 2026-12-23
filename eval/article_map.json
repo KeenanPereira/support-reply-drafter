@@ -1,0 +1,27 @@
+{
+  "about": "Which help articles answer each intent. Written by hand by the builder (Claude) from the 89 articles, before any search was run. Used only for scoring; the pipeline never reads it.",
+  "articles": {
+    "cancel_order": ["HC-05", "HC-19"],
+    "change_order": ["HC-83", "HC-19"],
+    "change_shipping_address": ["HC-09"],
+    "check_invoice": ["HC-38"],
+    "check_payment_methods": ["HC-02"],
+    "check_refund_policy": ["HC-04", "HC-26"],
+    "contact_customer_service": ["HC-27"],
+    "create_account": ["HC-01"],
+    "delivery_options": ["HC-06", "HC-23"],
+    "delivery_period": ["HC-06"],
+    "edit_account": ["HC-81"],
+    "get_invoice": ["HC-38"],
+    "get_refund": ["HC-04", "HC-26"],
+    "newsletter_subscription": ["HC-25"],
+    "place_order": ["HC-13", "HC-17"],
+    "recover_password": ["HC-80"],
+    "review": ["HC-20"],
+    "track_order": ["HC-03"]
+  },
+  "exceptions": [
+    {"intent": "newsletter_subscription", "if_text_matches": "unsubscri|cancel|stop|opt out|sign off|remove|no longer|not want|don't want", "articles": ["HC-84"]},
+    {"intent": "delivery_options", "if_text_matches": "to (Leeds|Austin|Pune|Lyon|France|India|Canada)", "articles": ["HC-06", "HC-07", "HC-23", "HC-34"]}
+  ]
+}
