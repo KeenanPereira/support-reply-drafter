@@ -10,6 +10,8 @@ COLS = ("id", "message", "intent", "confidence", "route", "reason", "article", "
 
 class Queue:
     def __init__(self, path: str | Path = "queue.db"):
+        if str(path) != ":memory:":
+            Path(path).parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(path, check_same_thread=False)
         self.db.execute(
             "create table if not exists queue (id integer primary key, message text not null, intent text, confidence real, "

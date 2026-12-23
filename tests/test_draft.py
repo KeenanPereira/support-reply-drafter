@@ -103,3 +103,17 @@ def test_a_handoff_cannot_be_approved_without_a_written_reply():
     with pytest.raises(ValueError):
         q.decide(i, "approve")
     assert q.decide(i, "approve", "I am sorry. I am looking into it.")["status"] == "approved with edits"
+
+
+def test_inbox_csv_to_drafts_csv(tmp_path, monkeypatch):
+    import csv
+
+    from replydrafter import __main__ as cli
+
+    monkeypatch.setattr("replydrafter.draft.build_drafter", lambda: drafter())
+    (tmp_path / "in.csv").write_text('message\n"I forgot my password"\n"=1+1"\n', encoding="utf-8")
+    cli.run_inbox(str(tmp_path / "in.csv"), str(tmp_path / "new" / "out.csv"), str(tmp_path / "other" / "q.db"))
+    rows = list(csv.DictReader(open(tmp_path / "new" / "out.csv", encoding="utf-8-sig")))
+    assert [r["article"] for r in rows] == ["A", "A"]
+    assert rows[1]["message"] == "'=1+1"
+    assert rows[0]["reason"] == ""

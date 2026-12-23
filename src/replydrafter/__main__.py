@@ -33,7 +33,7 @@ def run_inbox(path: str, out: str, db: str) -> None:
             item = queue.get(queue.add(drafter.draft(m)))
             drafts += item["route"] == "draft"
             # A cell that starts with = + - @ would run as a formula in Excel.
-            w.writerow({k: "'" + v if isinstance(v, str) and v[:1] in "=+-@" else v for k, v in item.items()})
+            w.writerow({k: "'" + v if isinstance(v, str) and v.startswith(("=", "+", "-", "@")) else v for k, v in item.items()})
             f.flush()
     print(f"{len(messages)} messages: {drafts} drafts waiting for approval, {len(messages) - drafts} for a person. {out}")
 
