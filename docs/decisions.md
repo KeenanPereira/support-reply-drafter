@@ -24,7 +24,7 @@ What was chosen, what was turned down, and why.
 
 - **Phi-3 mini returns JSON with the article's id and the reply.** The schema only allows the id it was shown, or "none", so it cannot cite an article that does not exist.
 - **Checks are plain rules, not a second LLM.** They catch new numbers, links, half-finished text, too many words the article does not contain, and claims such as "I have cancelled your order". That last one matters most: the tool has no access to orders, so such a sentence is always false.
-- **A failed draft is not retried.** It goes to a person with the reason. At 15 seconds a call, a retry costs more than it saves.
+- **A failed draft is not retried.** It goes to a person with the reason. At about 10 seconds a call, a retry costs more than it saves.
 - **Nothing is ever sent.** Approving a draft only marks it as ready. Connecting a helpdesk is left to whoever deploys it.
 
 - **Names the article never uses are stopped.** In run 1 a customer asked "Is Apple Pay OK?" and the draft said yes. The article lists cards and PayPal only. The first checks counted the customer's own words as support, so it passed. Now a capitalised name must be in the article.
@@ -33,6 +33,8 @@ What was chosen, what was turned down, and why.
 
 - **Run 1 was weak:** 52 of 83 drafts were good. Reading every draft showed why, and led to the three changes above and to handing contact questions to a person.
 - **The final score uses new messages.** Run 1's messages had shaped the design, so they could not score it. The settings were chosen on dev messages and the fixes were then run once on 162 messages, none of them used in run 1. Run 1 is kept in `results/run-1`.
+- **What changed:** 39 of 46 drafts were good (85%), up from 63%. The tool also drafts less, 46 messages instead of 83, so the estimated hours saved are about the same. The gain is trust: an agent meets one wrong draft in seven instead of more than one in three.
+- **What I did not fix:** Phi-3 said "the article does not answer this" for 34 messages, and for 29 of them the right article was in front of it. Loosening that after seeing the final test would mean tuning on the test. It is the first thing to try next, on dev messages, or with a stronger model.
 
 ## Scoring
 
