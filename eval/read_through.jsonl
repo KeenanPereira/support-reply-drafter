@@ -1,0 +1,46 @@
+{"n": 1, "ok": true, "note": ""}
+{"n": 7, "ok": true, "note": ""}
+{"n": 9, "ok": true, "note": ""}
+{"n": 11, "ok": true, "note": ""}
+{"n": 21, "ok": true, "note": ""}
+{"n": 23, "ok": true, "note": ""}
+{"n": 24, "ok": true, "note": ""}
+{"n": 25, "ok": true, "note": ""}
+{"n": 26, "ok": true, "note": ""}
+{"n": 27, "ok": true, "note": ""}
+{"n": 28, "ok": true, "note": ""}
+{"n": 42, "ok": true, "note": ""}
+{"n": 43, "ok": true, "note": ""}
+{"n": 44, "ok": true, "note": ""}
+{"n": 49, "ok": false, "note": "Lists only express shipping when asked for all the choices"}
+{"n": 50, "ok": false, "note": "Lists only express shipping when asked for all the choices"}
+{"n": 51, "ok": false, "note": "Lists only express shipping when asked for all the choices"}
+{"n": 52, "ok": false, "note": "Lists only express shipping when asked for all the choices"}
+{"n": 53, "ok": true, "note": ""}
+{"n": 54, "ok": false, "note": "True, but gives no delivery time although the article has one"}
+{"n": 55, "ok": true, "note": ""}
+{"n": 56, "ok": true, "note": ""}
+{"n": 57, "ok": true, "note": ""}
+{"n": 58, "ok": true, "note": ""}
+{"n": 65, "ok": true, "note": ""}
+{"n": 69, "ok": true, "note": ""}
+{"n": 84, "ok": true, "note": ""}
+{"n": 91, "ok": true, "note": ""}
+{"n": 92, "ok": true, "note": ""}
+{"n": 102, "ok": true, "note": ""}
+{"n": 103, "ok": true, "note": ""}
+{"n": 104, "ok": true, "note": ""}
+{"n": 114, "ok": false, "note": "Says the order has not shipped. Nobody knows that"}
+{"n": 122, "ok": false, "note": "Adds that opening the box is fine. The article does not say so"}
+{"n": 130, "ok": true, "note": ""}
+{"n": 133, "ok": true, "note": ""}
+{"n": 135, "ok": true, "note": ""}
+{"n": 138, "ok": true, "note": ""}
+{"n": 142, "ok": true, "note": ""}
+{"n": 143, "ok": true, "note": ""}
+{"n": 144, "ok": true, "note": ""}
+{"n": 147, "ok": true, "note": ""}
+{"n": 149, "ok": true, "note": ""}
+{"n": 150, "ok": true, "note": ""}
+{"n": 154, "ok": true, "note": ""}
+{"n": 159, "ok": true, "note": ""}

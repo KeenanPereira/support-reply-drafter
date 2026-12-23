@@ -1,0 +1,48 @@
+{
+ "model": "phi-3-mini",
+ "read_by_builder": 46,
+ "bitext": {
+  "messages": 108,
+  "answerable": 68,
+  "drafts_shown": 32,
+  "good_draft": 27,
+  "bad_draft": 5,
+  "handed_off_needed_no_draft": 40,
+  "handed_off_could_have_been_drafted": 36,
+  "baseline_right_article_pasted": 28,
+  "hours_by_hand_per_1000": 50.0,
+  "hours_with_tool_per_1000": 42.4,
+  "hours_saved_per_1000_estimate": 7.6
+ },
+ "own_words": {
+  "messages": 54,
+  "answerable": 34,
+  "drafts_shown": 14,
+  "good_draft": 12,
+  "bad_draft": 2,
+  "handed_off_needed_no_draft": 20,
+  "handed_off_could_have_been_drafted": 20,
+  "baseline_right_article_pasted": 9,
+  "hours_by_hand_per_1000": 50.0,
+  "hours_with_tool_per_1000": 43.2,
+  "hours_saved_per_1000_estimate": 6.8
+ },
+ "all": {
+  "messages": 162,
+  "answerable": 102,
+  "drafts_shown": 46,
+  "good_draft": 39,
+  "bad_draft": 7,
+  "handed_off_needed_no_draft": 60,
+  "handed_off_could_have_been_drafted": 56,
+  "baseline_right_article_pasted": 37,
+  "hours_by_hand_per_1000": 50.0,
+  "hours_with_tool_per_1000": 42.7,
+  "hours_saved_per_1000_estimate": 7.3
+ },
+ "seconds_per_draft": {
+  "median": 9.4,
+  "p95": 37.7,
+  "llm_calls": 88
+ }
+}
