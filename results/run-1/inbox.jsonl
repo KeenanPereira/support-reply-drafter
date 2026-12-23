@@ -1,0 +1,162 @@
+{"n": 1, "set": "bitext", "text": "help me canceling purchase #38972", "intent": "cancel_order", "right_articles": ["HC-05", "HC-19"]}
+{"n": 2, "set": "bitext", "text": "would it be possible to cancel purchase #60205", "intent": "cancel_order", "right_articles": ["HC-05", "HC-19"]}
+{"n": 3, "set": "bitext", "text": "i dont know how to cncel purchase #31204", "intent": "cancel_order", "right_articles": ["HC-05", "HC-19"]}
+{"n": 4, "set": "bitext", "text": "i dont knwo how i can cancel purchase #22122", "intent": "cancel_order", "right_articles": ["HC-05", "HC-19"]}
+{"n": 5, "set": "bitext", "text": "how do ii modify order #85590", "intent": "change_order", "right_articles": ["HC-83", "HC-19"]}
+{"n": 6, "set": "bitext", "text": "help me to switch several articles of order #35428", "intent": "change_order", "right_articles": ["HC-83", "HC-19"]}
+{"n": 7, "set": "bitext", "text": "I want assistance to swap some items of order #39315", "intent": "change_order", "right_articles": ["HC-83", "HC-19"]}
+{"n": 8, "set": "bitext", "text": "assistance to switch something of order #43956", "intent": "change_order", "right_articles": ["HC-83", "HC-19"]}
+{"n": 9, "set": "bitext", "text": "I want assistance to edit my shipping address", "intent": "change_shipping_address", "right_articles": ["HC-09"]}
+{"n": 10, "set": "bitext", "text": "there is a trouble correcting my delivery adxdress", "intent": "change_shipping_address", "right_articles": ["HC-09"]}
+{"n": 11, "set": "bitext", "text": "need help to modify the shipping address", "intent": "change_shipping_address", "right_articles": ["HC-09"]}
+{"n": 12, "set": "bitext", "text": "I cannot edit my shipping address", "intent": "change_shipping_address", "right_articles": ["HC-09"]}
+{"n": 13, "set": "bitext", "text": "I don't know what to do to see the cancellation fee", "intent": "check_cancellation_fee", "right_articles": []}
+{"n": 14, "set": "bitext", "text": "I don't know how to see the early termination charges", "intent": "check_cancellation_fee", "right_articles": []}
+{"n": 15, "set": "bitext", "text": "want assistance checking the temrination charge", "intent": "check_cancellation_fee", "right_articles": []}
+{"n": 16, "set": "bitext", "text": "help me see the termination charge", "intent": "check_cancellation_fee", "right_articles": []}
+{"n": 17, "set": "bitext", "text": "need help to take a quick look at bill #00108", "intent": "check_invoice", "right_articles": ["HC-38"]}
+{"n": 18, "set": "bitext", "text": "show me bill #00108", "intent": "check_invoice", "right_articles": ["HC-38"]}
+{"n": 19, "set": "bitext", "text": "i do not know what to do to look for thebill #00108", "intent": "check_invoice", "right_articles": ["HC-38"]}
+{"n": 20, "set": "bitext", "text": "how can I give a quick look at my bills from Maria Lopez?", "intent": "check_invoice", "right_articles": ["HC-38"]}
+{"n": 21, "set": "bitext", "text": "list your accepted payment options", "intent": "check_payment_methods", "right_articles": ["HC-02"]}
+{"n": 22, "set": "bitext", "text": "I have to see your payment methods, can I get some help?", "intent": "check_payment_methods", "right_articles": ["HC-02"]}
+{"n": 23, "set": "bitext", "text": "I'm trying to check ur payment modalitise", "intent": "check_payment_methods", "right_articles": ["HC-02"]}
+{"n": 24, "set": "bitext", "text": "where can I list your accepted payment optiions?", "intent": "check_payment_methods", "right_articles": ["HC-02"]}
+{"n": 25, "set": "bitext", "text": "I cannot see your reimbursement policy", "intent": "check_refund_policy", "right_articles": ["HC-04", "HC-26"]}
+{"n": 26, "set": "bitext", "text": "help checking in what situations can I ask to be refunded", "intent": "check_refund_policy", "right_articles": ["HC-04", "HC-26"]}
+{"n": 27, "set": "bitext", "text": "in what cases can i request to be refunded", "intent": "check_refund_policy", "right_articles": ["HC-04", "HC-26"]}
+{"n": 28, "set": "bitext", "text": "help me see under what circumtsances can I ask for refunds", "intent": "check_refund_policy", "right_articles": ["HC-04", "HC-26"]}
+{"n": 29, "set": "bitext", "text": "I have to file a customer claim against your organization", "intent": "complaint", "right_articles": []}
+{"n": 30, "set": "bitext", "text": "I do not know how to lodge a customer claim", "intent": "complaint", "right_articles": []}
+{"n": 31, "set": "bitext", "text": "I don't know how to file a consumer complaint", "intent": "complaint", "right_articles": []}
+{"n": 32, "set": "bitext", "text": "help lodging a reclamation against your business", "intent": "complaint", "right_articles": []}
+{"n": 33, "set": "bitext", "text": "show me at what time I can call customer service", "intent": "contact_customer_service", "right_articles": ["HC-27"]}
+{"n": 34, "set": "bitext", "text": "how do I see at what time I can call customer support?", "intent": "contact_customer_service", "right_articles": ["HC-27"]}
+{"n": 35, "set": "bitext", "text": "check at what time i can contact customer assistance", "intent": "contact_customer_service", "right_articles": ["HC-27"]}
+{"n": 36, "set": "bitext", "text": "where can I see at what time I can reach customer support?", "intent": "contact_customer_service", "right_articles": ["HC-27"]}
+{"n": 37, "set": "bitext", "text": "I want assistance chatting with someone", "intent": "contact_human_agent", "right_articles": []}
+{"n": 38, "set": "bitext", "text": "i cant contact an agent", "intent": "contact_human_agent", "right_articles": []}
+{"n": 39, "set": "bitext", "text": "I cannot talk to an operator", "intent": "contact_human_agent", "right_articles": []}
+{"n": 40, "set": "bitext", "text": "i cannot chat with an assistant", "intent": "contact_human_agent", "right_articles": []}
+{"n": 41, "set": "bitext", "text": "can you help me creating a pro account?", "intent": "create_account", "right_articles": ["HC-01"]}
+{"n": 42, "set": "bitext", "text": "is it possible to crewate a gold account", "intent": "create_account", "right_articles": ["HC-01"]}
+{"n": 43, "set": "bitext", "text": "i want help to create a different damn platinum account", "intent": "create_account", "right_articles": ["HC-01"]}
+{"n": 44, "set": "bitext", "text": "i have a question about creating a gold account", "intent": "create_account", "right_articles": ["HC-01"]}
+{"n": 45, "set": "bitext", "text": "i need help to cancel a freemium account", "intent": "delete_account", "right_articles": []}
+{"n": 46, "set": "bitext", "text": "I do not know what I have to do to delete the pro account", "intent": "delete_account", "right_articles": []}
+{"n": 47, "set": "bitext", "text": "i have a problem with the termination of my pro account", "intent": "delete_account", "right_articles": []}
+{"n": 48, "set": "bitext", "text": "I don't know how I can remove my standard account", "intent": "delete_account", "right_articles": []}
+{"n": 49, "set": "bitext", "text": "I want help to check what shipping methods are there", "intent": "delivery_options", "right_articles": ["HC-06", "HC-23"]}
+{"n": 50, "set": "bitext", "text": "help me to see what shipping options I have", "intent": "delivery_options", "right_articles": ["HC-06", "HC-23"]}
+{"n": 51, "set": "bitext", "text": "I want to see the methods for delivery, can you help me?", "intent": "delivery_options", "right_articles": ["HC-06", "HC-23"]}
+{"n": 52, "set": "bitext", "text": "I have to see the methods for shipment, I need assistance", "intent": "delivery_options", "right_articles": ["HC-06", "HC-23"]}
+{"n": 53, "set": "bitext", "text": "I need to see how soon can I expect my shipment", "intent": "delivery_period", "right_articles": ["HC-06"]}
+{"n": 54, "set": "bitext", "text": "how can I see how long it takes for the package to arrive?", "intent": "delivery_period", "right_articles": ["HC-06"]}
+{"n": 55, "set": "bitext", "text": "give me information about the shippong periods", "intent": "delivery_period", "right_articles": ["HC-06"]}
+{"n": 56, "set": "bitext", "text": "I am trying to check how soon can I expect the damn shipment", "intent": "delivery_period", "right_articles": ["HC-06"]}
+{"n": 57, "set": "bitext", "text": "need to modify the details on my user profile how to do it", "intent": "edit_account", "right_articles": ["HC-81"]}
+{"n": 58, "set": "bitext", "text": "updating informtaion on standard account", "intent": "edit_account", "right_articles": ["HC-81"]}
+{"n": 59, "set": "bitext", "text": "edit info on free account", "intent": "edit_account", "right_articles": ["HC-81"]}
+{"n": 60, "set": "bitext", "text": "updaing info on standard account", "intent": "edit_account", "right_articles": ["HC-81"]}
+{"n": 61, "set": "bitext", "text": "i do not know what to do to get my invoice #12588", "intent": "get_invoice", "right_articles": ["HC-38"]}
+{"n": 62, "set": "bitext", "text": "help getting my invoice #37777", "intent": "get_invoice", "right_articles": ["HC-38"]}
+{"n": 63, "set": "bitext", "text": "gedtting bill from Tom Reed", "intent": "get_invoice", "right_articles": ["HC-38"]}
+{"n": 64, "set": "bitext", "text": "get ibll #12588", "intent": "get_invoice", "right_articles": ["HC-38"]}
+{"n": 65, "set": "bitext", "text": "I want help to request rebates of money", "intent": "get_refund", "right_articles": ["HC-04", "HC-26"]}
+{"n": 66, "set": "bitext", "text": "I paid $122 for this product, how doI get a rebate?", "intent": "get_refund", "right_articles": ["HC-04", "HC-26"]}
+{"n": 67, "set": "bitext", "text": "need assistance to request rebates of my money", "intent": "get_refund", "right_articles": ["HC-04", "HC-26"]}
+{"n": 68, "set": "bitext", "text": "what do I need to do to demand a refund of my money?", "intent": "get_refund", "right_articles": ["HC-04", "HC-26"]}
+{"n": 69, "set": "bitext", "text": "help me to unsubscribe from the company newsletter", "intent": "newsletter_subscription", "right_articles": ["HC-84"]}
+{"n": 70, "set": "bitext", "text": "i cant subscribe to the damn company newsletter", "intent": "newsletter_subscription", "right_articles": ["HC-25"]}
+{"n": 71, "set": "bitext", "text": "I don't know how to unsubscribe from your newsletter", "intent": "newsletter_subscription", "right_articles": ["HC-84"]}
+{"n": 72, "set": "bitext", "text": "need assistance to subscribe to the company newsletter", "intent": "newsletter_subscription", "right_articles": ["HC-25"]}
+{"n": 73, "set": "bitext", "text": "i do not know how to notify of a trouble with online payment", "intent": "payment_issue", "right_articles": []}
+{"n": 74, "set": "bitext", "text": "I need assistance reporting an issue with online payment", "intent": "payment_issue", "right_articles": []}
+{"n": 75, "set": "bitext", "text": "I need to report a payment error, how can I do it?", "intent": "payment_issue", "right_articles": []}
+{"n": 76, "set": "bitext", "text": "i want assistance reporting a problem with payment", "intent": "payment_issue", "right_articles": []}
+{"n": 77, "set": "bitext", "text": "need assistance to acquire a product", "intent": "place_order", "right_articles": ["HC-13", "HC-17"]}
+{"n": 78, "set": "bitext", "text": "is it possible to purchase several bloody items?", "intent": "place_order", "right_articles": ["HC-13", "HC-17"]}
+{"n": 79, "set": "bitext", "text": "I do not know how I can buy several articles", "intent": "place_order", "right_articles": ["HC-13", "HC-17"]}
+{"n": 80, "set": "bitext", "text": "I need assistance to earn several products", "intent": "place_order", "right_articles": ["HC-13", "HC-17"]}
+{"n": 81, "set": "bitext", "text": "I don't know what I have to do to reset the pass of my user", "intent": "recover_password", "right_articles": ["HC-80"]}
+{"n": 82, "set": "bitext", "text": "I donot know how to recover my pwd", "intent": "recover_password", "right_articles": ["HC-80"]}
+{"n": 83, "set": "bitext", "text": "I cannot remember my user PIN, I would like to restore it", "intent": "recover_password", "right_articles": ["HC-80"]}
+{"n": 84, "set": "bitext", "text": "I'm trying to retrieve the access key of my account", "intent": "recover_password", "right_articles": ["HC-80"]}
+{"n": 85, "set": "bitext", "text": "i do not know what i have to do to notify of a sign-up error", "intent": "registration_problems", "right_articles": []}
+{"n": 86, "set": "bitext", "text": "where do I inform of signup issues?", "intent": "registration_problems", "right_articles": []}
+{"n": 87, "set": "bitext", "text": "could you help me notify of an error with signup?", "intent": "registration_problems", "right_articles": []}
+{"n": 88, "set": "bitext", "text": "I don't know what to do to notify of registration issues", "intent": "registration_problems", "right_articles": []}
+{"n": 89, "set": "bitext", "text": "ya have a section to send my feedback about ur products", "intent": "review", "right_articles": ["HC-20"]}
+{"n": 90, "set": "bitext", "text": "i need assistance sending feedback for u company", "intent": "review", "right_articles": ["HC-20"]}
+{"n": 91, "set": "bitext", "text": "do you have a method to leave an opinion for your services?", "intent": "review", "right_articles": ["HC-20"]}
+{"n": 92, "set": "bitext", "text": "I do not know how I can send some feedback for your company", "intent": "review", "right_articles": ["HC-20"]}
+{"n": 93, "set": "bitext", "text": "i do not know how i can set up my new deilvery address", "intent": "set_up_shipping_address", "right_articles": []}
+{"n": 94, "set": "bitext", "text": "i do not know how to set up the deliivery address", "intent": "set_up_shipping_address", "right_articles": []}
+{"n": 95, "set": "bitext", "text": "where do I enter my shipping address?", "intent": "set_up_shipping_address", "right_articles": []}
+{"n": 96, "set": "bitext", "text": "I have an issue setting a difgferent delivery address up", "intent": "set_up_shipping_address", "right_articles": []}
+{"n": 97, "set": "bitext", "text": "I don't know what to do to change to the gold account", "intent": "switch_account", "right_articles": []}
+{"n": 98, "set": "bitext", "text": "i need help using the free account", "intent": "switch_account", "right_articles": []}
+{"n": 99, "set": "bitext", "text": "help me to use the gold profile", "intent": "switch_account", "right_articles": []}
+{"n": 100, "set": "bitext", "text": "i cannot switch to the standard account", "intent": "switch_account", "right_articles": []}
+{"n": 101, "set": "bitext", "text": "can you help me track order #23394?", "intent": "track_order", "right_articles": ["HC-03"]}
+{"n": 102, "set": "bitext", "text": "how do i check the eta of order00123842", "intent": "track_order", "right_articles": ["HC-03"]}
+{"n": 103, "set": "bitext", "text": "I try to check purchase #24136 current status", "intent": "track_order", "right_articles": ["HC-03"]}
+{"n": 104, "set": "bitext", "text": "how to see the status of order #55315", "intent": "track_order", "right_articles": ["HC-03"]}
+{"n": 105, "set": "bitext", "text": "i cannot see if there is anything new on my refund", "intent": "track_refund", "right_articles": []}
+{"n": 106, "set": "bitext", "text": "can you help me to see the current status of my refund?", "intent": "track_refund", "right_articles": []}
+{"n": 107, "set": "bitext", "text": "i expect a restitution of $365 was it processed already", "intent": "track_refund", "right_articles": []}
+{"n": 108, "set": "bitext", "text": "how to see if there are any updates on the refund?", "intent": "track_refund", "right_articles": []}
+{"n": 109, "set": "own_words", "text": "Changed my mind about the rug, order 70415, please don't send it", "intent": "cancel_order", "right_articles": ["HC-05", "HC-19"]}
+{"n": 110, "set": "own_words", "text": "My son ordered a console without asking me. How do I undo it?", "intent": "cancel_order", "right_articles": ["HC-05", "HC-19"]}
+{"n": 111, "set": "own_words", "text": "Can I add a phone case to the order I made this morning?", "intent": "change_order", "right_articles": ["HC-83", "HC-19"]}
+{"n": 112, "set": "own_words", "text": "Order 29930 should be size 9, not size 8. Can you sort that?", "intent": "change_order", "right_articles": ["HC-83", "HC-19"]}
+{"n": 113, "set": "own_words", "text": "I'll be at my sister's next week, can the box go there instead?", "intent": "change_shipping_address", "right_articles": ["HC-09"]}
+{"n": 114, "set": "own_words", "text": "Wrong postcode on my order, how do I correct where it's going?", "intent": "change_shipping_address", "right_articles": ["HC-09"]}
+{"n": 115, "set": "own_words", "text": "Does it cost anything to call off an order?", "intent": "check_cancellation_fee", "right_articles": []}
+{"n": 116, "set": "own_words", "text": "What would I owe you if I ended my membership this month?", "intent": "check_cancellation_fee", "right_articles": []}
+{"n": 117, "set": "own_words", "text": "I can't work out where my bills are kept on your site", "intent": "check_invoice", "right_articles": ["HC-38"]}
+{"n": 118, "set": "own_words", "text": "Show me what I was billed for in October please", "intent": "check_invoice", "right_articles": ["HC-38"]}
+{"n": 119, "set": "own_words", "text": "Is Apple Pay OK?", "intent": "check_payment_methods", "right_articles": ["HC-02"]}
+{"n": 120, "set": "own_words", "text": "Which cards work on your site?", "intent": "check_payment_methods", "right_articles": ["HC-02"]}
+{"n": 121, "set": "own_words", "text": "Say I don't like it once it arrives, do I get my money back?", "intent": "check_refund_policy", "right_articles": ["HC-04", "HC-26"]}
+{"n": 122, "set": "own_words", "text": "What are your rules on refunds?", "intent": "check_refund_policy", "right_articles": ["HC-04", "HC-26"]}
+{"n": 123, "set": "own_words", "text": "Terrible experience from start to finish, I expect someone to answer for this", "intent": "complaint", "right_articles": []}
+{"n": 124, "set": "own_words", "text": "I want to report how badly your team handled my case", "intent": "complaint", "right_articles": []}
+{"n": 125, "set": "own_words", "text": "How do I get hold of your support team?", "intent": "contact_customer_service", "right_articles": ["HC-27"]}
+{"n": 126, "set": "own_words", "text": "Are you lot open on Sundays?", "intent": "contact_customer_service", "right_articles": ["HC-27"]}
+{"n": 127, "set": "own_words", "text": "Is there an actual person I can chat to?", "intent": "contact_human_agent", "right_articles": []}
+{"n": 128, "set": "own_words", "text": "I don't want the robot, put me through to someone", "intent": "contact_human_agent", "right_articles": []}
+{"n": 129, "set": "own_words", "text": "I'd like to register, what do I click?", "intent": "create_account", "right_articles": ["HC-01"]}
+{"n": 130, "set": "own_words", "text": "Do you have a page where I can open an account?", "intent": "create_account", "right_articles": ["HC-01"]}
+{"n": 131, "set": "own_words", "text": "Remove all my details and shut my account", "intent": "delete_account", "right_articles": []}
+{"n": 132, "set": "own_words", "text": "I want out. How do I get rid of my profile?", "intent": "delete_account", "right_articles": []}
+{"n": 133, "set": "own_words", "text": "Can I pay extra to get it faster?", "intent": "delivery_options", "right_articles": ["HC-06", "HC-23"]}
+{"n": 134, "set": "own_words", "text": "What shipping choices do I have?", "intent": "delivery_options", "right_articles": ["HC-06", "HC-23"]}
+{"n": 135, "set": "own_words", "text": "How long until my stuff arrives once I've paid?", "intent": "delivery_period", "right_articles": ["HC-06"]}
+{"n": 136, "set": "own_words", "text": "When would a parcel sent on Monday get to me?", "intent": "delivery_period", "right_articles": ["HC-06"]}
+{"n": 137, "set": "own_words", "text": "The email on my account is an old one, how do I change it?", "intent": "edit_account", "right_articles": ["HC-81"]}
+{"n": 138, "set": "own_words", "text": "My name is spelled wrong on my profile", "intent": "edit_account", "right_articles": ["HC-81"]}
+{"n": 139, "set": "own_words", "text": "I need a receipt with VAT on it for order 44871", "intent": "get_invoice", "right_articles": ["HC-38"]}
+{"n": 140, "set": "own_words", "text": "Can I download the bill for what I bought last week?", "intent": "get_invoice", "right_articles": ["HC-38"]}
+{"n": 141, "set": "own_words", "text": "Please refund me for the blender, it isn't what I expected", "intent": "get_refund", "right_articles": ["HC-04", "HC-26"]}
+{"n": 142, "set": "own_words", "text": "These shoes are going back, how do I get paid back?", "intent": "get_refund", "right_articles": ["HC-04", "HC-26"]}
+{"n": 143, "set": "own_words", "text": "Put me on the list for your news and deals", "intent": "newsletter_subscription", "right_articles": ["HC-25"]}
+{"n": 144, "set": "own_words", "text": "Too many marketing emails from you, how do I make them stop?", "intent": "newsletter_subscription", "right_articles": ["HC-84"]}
+{"n": 145, "set": "own_words", "text": "It took my money but says the payment failed", "intent": "payment_issue", "right_articles": []}
+{"n": 146, "set": "own_words", "text": "Your checkout won't accept my card even though there's money on it", "intent": "payment_issue", "right_articles": []}
+{"n": 147, "set": "own_words", "text": "I found a sofa I like, what's the next step to buy it?", "intent": "place_order", "right_articles": ["HC-13", "HC-17"]}
+{"n": 148, "set": "own_words", "text": "Can you walk me through ordering from your site?", "intent": "place_order", "right_articles": ["HC-13", "HC-17"]}
+{"n": 149, "set": "own_words", "text": "It says my password is wrong and I can't remember it", "intent": "recover_password", "right_articles": ["HC-80"]}
+{"n": 150, "set": "own_words", "text": "How do I get back into my account? I've forgotten the password", "intent": "recover_password", "right_articles": ["HC-80"]}
+{"n": 151, "set": "own_words", "text": "I can't register, the page just reloads every time", "intent": "registration_problems", "right_articles": []}
+{"n": 152, "set": "own_words", "text": "It says my email is already taken when I try to sign up but I've never used you", "intent": "registration_problems", "right_articles": []}
+{"n": 153, "set": "own_words", "text": "I want to tell other buyers how good this tent is", "intent": "review", "right_articles": ["HC-20"]}
+{"n": 154, "set": "own_words", "text": "Where do I put stars and a comment for the kettle?", "intent": "review", "right_articles": ["HC-20"]}
+{"n": 155, "set": "own_words", "text": "How do I add my work address to my account for deliveries?", "intent": "set_up_shipping_address", "right_articles": []}
+{"n": 156, "set": "own_words", "text": "I haven't got an address saved yet, where do I enter one?", "intent": "set_up_shipping_address", "right_articles": []}
+{"n": 157, "set": "own_words", "text": "Move me up to the gold tier please", "intent": "switch_account", "right_articles": []}
+{"n": 158, "set": "own_words", "text": "I'm on pro but I only need the free one now", "intent": "switch_account", "right_articles": []}
+{"n": 159, "set": "own_words", "text": "Can you tell me where order 90122 has got to?", "intent": "track_order", "right_articles": ["HC-03"]}
+{"n": 160, "set": "own_words", "text": "It's been four days, has my package left yet?", "intent": "track_order", "right_articles": ["HC-03"]}
+{"n": 161, "set": "own_words", "text": "When will the refund you promised land in my bank?", "intent": "track_refund", "right_articles": []}
+{"n": 162, "set": "own_words", "text": "Still waiting on my 60 dollars back, what's happening with it?", "intent": "track_refund", "right_articles": []}

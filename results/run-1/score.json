@@ -1,0 +1,24 @@
+{
+ "about": "First design: the LLM chose among three articles. Scored as saved, with the checks of that day.",
+ "bitext": {
+  "messages": 108,
+  "drafts_shown": 66,
+  "good_draft": 41,
+  "bad_draft": 25,
+  "hours_saved_per_1000_estimate": 8.8
+ },
+ "own_words": {
+  "messages": 54,
+  "drafts_shown": 17,
+  "good_draft": 11,
+  "bad_draft": 6,
+  "hours_saved_per_1000_estimate": 4.9
+ },
+ "all": {
+  "messages": 162,
+  "drafts_shown": 83,
+  "good_draft": 52,
+  "bad_draft": 31,
+  "hours_saved_per_1000_estimate": 7.5
+ }
+}
