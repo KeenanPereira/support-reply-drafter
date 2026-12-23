@@ -1,0 +1,11 @@
+.env*
+keys.env
+.venv/
+data/raw/
+data/cache/
+queue.db
+*.db
+out/
+__pycache__/
+*.egg-info/
+.pytest_cache/
